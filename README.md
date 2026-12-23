@@ -1,6 +1,10 @@
-# Feather - Next-Day Market Insights
+# Feather (the early version)
 
-A production-quality web application providing next-day market insights using ML baseline (SVR/RF) and optional LLM-based sentiment features.
+> **Heads up:** this is where Feather started, back in fall 2025. Our team of four moved to a shared repo after this, and the
+> finished app is live at **[feathertrade.org](https://www.feathertrade.org)**. This one stays up as a time capsule.
+
+Feather gives you next-day market insights. A baseline ML model (SVR and random forest) makes the call, and an optional LLM
+reads the news for sentiment. The setup notes below are from that first version and may have aged a little.
 
 ## Quick Start
 
